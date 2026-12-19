@@ -1,0 +1,1 @@
+Hobbyist mathematician working solo
